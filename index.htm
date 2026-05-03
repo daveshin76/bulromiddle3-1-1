@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중3 영어 기말고사 고득점 6주 전략 — 학부모 가이드</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Oswald:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:      #f6f4ef;
+  --white:   #ffffff;
+  --ink:     #161210;
+  --charcoal:#2e2924;
+  --stone:   #635d55;
+  --rule:    #d0c8bc;
+  --border:  #e2dbd0;
+
+  /* accent palette */
+  --w1:  #7b2d2d;   /* 관계대명사+be */
+  --w2:  #1f4d7a;   /* 과거완료 */
+  --w3:  #2a5e3a;   /* 동사강조 do */
+  --w4:  #6b4400;   /* 간접의문문 */
+  --w5:  #3d2a6b;   /* 독해·대화 */
+
+  --w1l: #fdf0f0;
+  --w2l: #eef4fb;
+  --w3l: #eef6f1;
+  --w4l: #fdf6ee;
+  --w5l: #f4f0fd;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Noto Sans KR',sans-serif; background:var(--bg); color:var(--ink); line-height:1.76; }
+
+/* ── HEADER ── */
+.header {
+  background: var(--ink);
+  position: relative; overflow: hidden;
+}
+.header-accent {
+  display: flex;
+  height: 6px;
+}
+.ha { flex:1; }
+.ha1 { background:var(--w1); }
+.ha2 { background:var(--w2); }
+.ha3 { background:var(--w3); }
+.ha4 { background:var(--w4); }
+.ha5 { background:var(--w5); }
+
+.header-inner {
+  max-width:980px; margin:0 auto; padding:52px 32px 48px;
+  display:grid; grid-template-columns:1fr auto; gap:32px; align-items:end;
+}
+@media(max-width:620px){ .header-inner { grid-template-columns:1fr; } }
+.header-kicker {
+  font-family:'Oswald',sans-serif;
+  font-size:10px; letter-spacing:0.3em; text-transform:uppercase;
+  color:rgba(255,255,255,0.38); margin-bottom:14px;
+}
+.header-title {
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(26px,4.5vw,52px);
+  font-weight:700; color:#fff;
+  line-height:1.12; letter-spacing:-0.4px;
+  margin-bottom:12px;
+}
+.header-title em { font-style:italic; color:#f0d080; }
+.header-sub {
+  font-size:13px; color:rgba(255,255,255,0.48);
+  font-weight:300; line-height:1.7; max-width:520px;
+}
+.header-badge {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding:20px 24px; text-align:center;
+  min-width:140px;
+}
+.header-badge .bn {
+  font-family:'Oswald',sans-serif;
+  font-size:52px; font-weight:700;
+  color:#f0d080; line-height:1;
+  display:block; margin-bottom:4px;
+}
+.header-badge .bl {
+  font-size:11px; color:rgba(255,255,255,0.45);
+  letter-spacing:0.12em; text-transform:uppercase;
+  line-height:1.4;
+}
+.header-meta {
+  background: rgba(255,255,255,0.06);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display:flex; flex-wrap:wrap;
+}
+.hm { padding:14px 24px; border-right:1px solid rgba(255,255,255,0.08); flex:1; min-width:130px; }
+.hm:last-child { border-right:none; }
+.hm .hml { font-size:9px; font-family:'Oswald',sans-serif; letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.32); margin-bottom:3px; }
+.hm .hmv { font-size:13px; font-weight:600; color:rgba(255,255,255,0.82); }
+
+/* ── LAYOUT ── */
+.wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+section { padding:60px 0; border-bottom:1px solid var(--border); }
+section:last-of-type { border-bottom:none; }
+
+.sec-eye {
+  font-family:'Oswald',sans-serif;
+  font-size:9.5px; letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--stone); margin-bottom:6px;
+}
+.sec-title {
+  font-family:'Noto Serif KR',serif;
+  font-size:clamp(19px,2.8vw,27px); font-weight:700;
+  color:var(--ink); line-height:1.25; margin-bottom:28px;
+}
+
+/* ── GRAMMAR MAP ── */
+.gmap {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+  gap:0; border:1px solid var(--border); overflow:hidden; margin-bottom:28px;
+}
+.gm {
+  padding:22px 18px;
+  border-right:1px solid var(--border);
+  background:var(--white);
+}
+.gm:last-child { border-right:none; }
+.gm-num {
+  font-family:'Oswald',sans-serif; font-size:36px; font-weight:700;
+  line-height:1; margin-bottom:6px;
+}
+.gm-title { font-size:13px; font-weight:700; color:var(--ink); margin-bottom:5px; }
+.gm-desc { font-size:11.5px; color:var(--stone); line-height:1.55; }
+.gm1 .gm-num { color:var(--w1); }
+.gm2 .gm-num { color:var(--w2); }
+.gm3 .gm-num { color:var(--w3); }
+.gm4 .gm-num { color:var(--w4); }
+
+/* ── FREQUENCY TABLE ── */
+.freq-table {
+  width:100%; border-collapse:collapse; font-size:12.5px; margin-bottom:20px;
+}
+.freq-table thead th {
+  background:var(--charcoal); color:#fff;
+  padding:11px 14px; text-align:left;
+  font-family:'Oswald',sans-serif; font-size:10px;
+  letter-spacing:0.18em; text-transform:uppercase; font-weight:400;
+}
+.freq-table tbody td {
+  padding:12px 14px; border-bottom:1px solid var(--border);
+  vertical-align:top; line-height:1.65;
+  color:var(--stone); background:var(--white);
+}
+.freq-table tr:nth-child(even) td { background:var(--bg); }
+.freq-table td:first-child { font-weight:700; color:var(--ink); width:110px; }
+.freq-table td:nth-child(2) { font-family:'Courier New',monospace; font-size:11.5px; }
+.dot-row { display:flex; gap:5px; flex-wrap:wrap; margin-top:4px; }
+.school-dot {
+  width:20px; height:20px; border-radius:50%;
+  font-size:8px; font-weight:700; color:#fff;
+  display:flex; align-items:center; justify-content:center;
+}
+
+/* ── TRAP CARDS ── */
+.trap-grid {
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:16px; margin-bottom:24px;
+}
+@media(max-width:560px){ .trap-grid { grid-template-columns:1fr; } }
+.trap-card {
+  background:var(--white); border:1px solid var(--border);
+  overflow:hidden;
+}
+.tc-head {
+  padding:14px 18px;
+  display:flex; align-items:center; gap:10px;
+}
+.tc-head h4 { font-size:13.5px; font-weight:700; color:#fff; }
+.tc-badge {
+  font-family:'Oswald',sans-serif; font-size:9px;
+  letter-spacing:0.1em; padding:2px 8px;
+  border:1px solid rgba(255,255,255,0.3);
+  color:rgba(255,255,255,0.7);
+}
+.tc-body { padding:16px 18px; }
+.tc-eg {
+  margin-bottom:10px;
+  background:var(--bg); padding:10px 12px;
+  font-size:12px; line-height:1.65;
+}
+.tc-eg .wrong { color:#c0321a; font-family:'Courier New',monospace; }
+.tc-eg .right { color:#1f6b3a; font-family:'Courier New',monospace; }
+.tc-eg .label { font-size:10px; font-weight:700; letter-spacing:0.1em; color:var(--stone); }
+.tc-point { font-size:12px; color:var(--stone); line-height:1.7; }
+.tc-point strong { color:var(--ink); }
+
+/* ── CALLOUT ── */
+.callout {
+  padding:20px 22px; margin:20px 0;
+  font-size:13px; line-height:1.82;
+  border:1px solid var(--border);
+}
+.callout.gold { border-left:4px solid #c8920a; background:#fdf6e3; color:#4a3600; }
+.callout.red  { border-left:4px solid var(--w1); background:var(--w1l); color:#4a0d0d; }
+.callout.blue { border-left:4px solid var(--w2); background:var(--w2l); color:#0d2440; }
+.callout.green{ border-left:4px solid var(--w3); background:var(--w3l); color:#0d2e18; }
+.callout.brown{ border-left:4px solid var(--w4); background:var(--w4l); color:#3a2000; }
+.callout-label { font-size:9px; font-family:'Oswald',sans-serif; letter-spacing:0.25em; text-transform:uppercase; margin-bottom:7px; }
+.callout strong { font-weight:700; }
+
+/* ── 6-WEEK ROADMAP ── */
+.weeks { display:flex; flex-direction:column; gap:0; }
+.week-item {
+  display:grid; grid-template-columns:100px 1fr;
+  border-bottom:1px solid var(--border);
+  overflow:hidden;
+}
+.week-item:last-child { border-bottom:none; }
+.week-left {
+  display:flex; flex-direction:column;
+  align-items:center; justify-content:center;
+  padding:24px 16px; gap:4px; text-align:center;
+}
+.week-num {
+  font-family:'Oswald',sans-serif;
+  font-size:13px; font-weight:400;
+  letter-spacing:0.2em; text-transform:uppercase;
+  color:#fff; margin-bottom:2px;
+}
+.week-label {
+  font-family:'Oswald',sans-serif;
+  font-size:20px; font-weight:700; color:#fff;
+  line-height:1;
+}
+.week-tag {
+  font-size:9px; font-weight:600;
+  letter-spacing:0.1em; color:rgba(255,255,255,0.55);
+  text-transform:uppercase; margin-top:4px;
+}
+.week-right { background:var(--white); padding:22px 24px; }
+.week-right h4 {
+  font-family:'Noto Serif KR',serif;
+  font-size:15px; font-weight:700;
+  color:var(--ink); margin-bottom:10px;
+}
+.week-right .wdesc {
+  font-size:12.5px; color:var(--stone); line-height:1.8;
+  margin-bottom:14px;
+}
+.week-tasks { list-style:none; display:flex; flex-direction:column; gap:8px; }
+.week-tasks li {
+  font-size:12px; color:var(--stone); line-height:1.65;
+  padding-left:18px; position:relative;
+}
+.week-tasks li::before {
+  content:'›'; position:absolute; left:0;
+  font-weight:900; color:var(--rule);
+}
+.week-tasks li strong { color:var(--ink); }
+.week-focus {
+  margin-top:12px;
+  display:flex; flex-wrap:wrap; gap:6px;
+}
+.wf-tag {
+  font-size:10px; padding:3px 10px; font-weight:600;
+  letter-spacing:0.05em; border:1px solid;
+}
+
+/* ── SCORE ZONE ── */
+.score-row {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:0; border:1px solid var(--border); overflow:hidden;
+}
+.sr { background:var(--white); padding:22px 20px; border-right:1px solid var(--border); }
+.sr:last-child { border-right:none; }
+.sr-band {
+  font-family:'Oswald',sans-serif;
+  font-size:22px; font-weight:700; margin-bottom:8px;
+}
+.sr-title { font-size:12.5px; font-weight:700; color:var(--ink); margin-bottom:6px; }
+.sr-desc { font-size:12px; color:var(--stone); line-height:1.7; }
+.sr1 .sr-band { color:var(--w3); }
+.sr2 .sr-band { color:var(--w2); }
+.sr3 .sr-band { color:var(--w4); }
+.sr4 .sr-band { color:var(--w1); }
+
+/* ── CHECKLIST ── */
+.checklist-3col {
+  display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px;
+}
+@media(max-width:700px){ .checklist-3col { grid-template-columns:1fr 1fr; } }
+@media(max-width:480px){ .checklist-3col { grid-template-columns:1fr; } }
+.cl-item {
+  background:var(--white); border:1px solid var(--border);
+  padding:15px 16px;
+  display:flex; align-items:flex-start; gap:11px;
+  font-size:12px; color:var(--stone); line-height:1.6;
+}
+.cl-box {
+  width:18px; height:18px; border:2px solid var(--border);
+  flex-shrink:0; margin-top:1px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  transition:all 0.15s;
+}
+.cl-box:hover { border-color:var(--charcoal); }
+.cl-box.checked { background:var(--charcoal); border-color:var(--charcoal); }
+.cl-box.checked::after { content:'✓'; color:#fff; font-size:10px; font-weight:900; }
+.cl-item strong { color:var(--ink); display:block; margin-bottom:2px; font-size:12.5px; }
+
+/* ── PATTERN BOX ── */
+.pattern-list { display:flex; flex-direction:column; gap:0; border:1px solid var(--border); }
+.pl-item {
+  display:grid; grid-template-columns:56px 1fr;
+  border-bottom:1px solid var(--border);
+  background:var(--white); overflow:hidden;
+}
+.pl-item:last-child { border-bottom:none; }
+.pl-icon {
+  display:flex; align-items:center; justify-content:center;
+  font-size:15px;
+}
+.pl-body { padding:16px 18px; }
+.pl-body h5 { font-size:13px; font-weight:700; color:var(--ink); margin-bottom:6px; }
+.pl-body p { font-size:12.5px; color:var(--stone); line-height:1.75; }
+.pl-body .eg { font-family:'Courier New',monospace; font-size:11.5px; margin-top:6px; line-height:1.6; }
+.eg-x { color:#c0321a; }
+.eg-o { color:#1f6b3a; }
+
+/* ── FOOTER ── */
+footer {
+  background:var(--charcoal);
+  color:rgba(255,255,255,0.3);
+  text-align:center; padding:28px 20px;
+  font-size:11px; letter-spacing:0.08em; line-height:1.8;
+}
+footer strong { color:#f0d080; }
+
+/* anim */
+@keyframes up { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+.fade { animation:up 0.5s ease both; }
+.d1{animation-delay:.1s} .d2{animation-delay:.18s} .d3{animation-delay:.26s}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="header">
+  <div class="header-accent">
+    <div class="ha ha1"></div><div class="ha ha2"></div>
+    <div class="ha ha3"></div><div class="ha ha4"></div>
+    <div class="ha ha5"></div>
+  </div>
+  <div class="header-inner">
+    <div>
+      <div class="header-kicker fade">불로중학교 3학년 영어 · 학부모 전략 가이드</div>
+      <h1 class="header-title fade d1">기말고사 <em>고득점</em><br>6주 완성 전략</h1>
+      <p class="header-sub fade d2">전국 9개교 기출 완전 분석 기반 · 핵심 문법 4종 집중 로드맵<br>관계대명사+be동사 · 과거완료 · 동사강조 do · 간접의문문</p>
+    </div>
+    <div class="header-badge fade d3">
+      <span class="bn">9</span>
+      <span class="bl">개교<br>기출 분석</span>
+    </div>
+  </div>
+  <div class="header-meta">
+    <div class="hm"><div class="hml">분석 학교</div><div class="hmv">가람·군산동원·가경·옥천여중·수곡·월암·월촌·해마루·동패</div></div>
+    <div class="hm"><div class="hml">교과서</div><div class="hmv">미래엔(최연희) 3과·4과</div></div>
+    <div class="hm"><div class="hml">핵심 문법</div><div class="hmv">4대 고출제 영역</div></div>
+    <div class="hm"><div class="hml">종합 난이도</div><div class="hmv">중상 ~ 高</div></div>
+  </div>
+</header>
+
+<!-- ═══ SECTION 1: 9개교 공통 출제 패턴 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Cross-School Analysis</div>
+    <h2 class="sec-title">9개교 기출을 분석해서 발견한 — 공통 출제 패턴 4가지</h2>
+
+    <div class="gmap">
+      <div class="gm gm1">
+        <div class="gm-num">①</div>
+        <div class="gm-title">관계대명사 + be동사 생략</div>
+        <div class="gm-desc">현재분사(~ing)·과거분사(p.p.)로 명사 수식. 9개교 전체 출제. "the man <em>wearing</em> / <em>named</em> Robert Johnson"</div>
+      </div>
+      <div class="gm gm2">
+        <div class="gm-num">②</div>
+        <div class="gm-title">과거완료 (had p.p.)</div>
+        <div class="gm-desc">두 과거 사건의 선후 관계 표현. 군산동원·옥천여·월촌·해마루 집중 출제. "before/after/by the time" 연계</div>
+      </div>
+      <div class="gm gm3">
+        <div class="gm-num">③</div>
+        <div class="gm-title">동사강조 do/does/did</div>
+        <div class="gm-desc">평서문에서 동사 강조. 군산동원 24번, 월암 20번, 수곡 23번, 가람 24번 핵심 출제. "She <em>does</em> want / carrots <em>do</em> keep"</div>
+      </div>
+      <div class="gm gm4">
+        <div class="gm-num">④</div>
+        <div class="gm-title">간접의문문 어순</div>
+        <div class="gm-desc">의문사+주어+동사 어순. 9개교 모두 출제. "I wonder <em>where that music is coming from</em>" — 도치 금지가 핵심</div>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <div class="callout-label" style="color:#c8920a;">📊 빅 픽처</div>
+      <strong>이 4가지 문법이 기말고사 배점의 약 40~50%를 차지합니다.</strong> 9개교 기출을 분석한 결과, 어느 학교든 이 4가지 중 최소 3개 이상은 반드시 출제되었습니다. 독해와 대화문은 교과서 4과(해녀·Zin Kim 인터뷰)와 3과(시금치·당근·토마토) 지문이 거의 고정적으로 출제됩니다. 지문 내용을 아는 것과 모르는 것의 차이가 세부사항 문항에서 결정적입니다.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 2: 학교별 출제 경향 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Exam Patterns by School</div>
+    <h2 class="sec-title">9개교 출제 경향 비교 — 무엇이 자주, 어떻게 나왔나</h2>
+
+    <table class="freq-table">
+      <thead>
+        <tr>
+          <th>출제 유형</th>
+          <th>대표 기출 문항 예시</th>
+          <th>출제 학교 수</th>
+          <th>출제 특징</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>관계대명사+be<br>생략 분사구문</td>
+          <td>a man <span style="color:var(--w1);font-weight:700;">named</span> Robert / people <span style="color:var(--w1);font-weight:700;">watching</span> him / bombs <span style="color:var(--w1);font-weight:700;">hidden</span> in the ground</td>
+          <td style="text-align:center; font-weight:700; color:var(--w1);">9/9</td>
+          <td>능동(~ing) vs 수동(p.p.) 선택 문항이 모든 학교에 출제. 3~4점 배점이 주류</td>
+        </tr>
+        <tr>
+          <td>과거완료 시제</td>
+          <td>she <span style="color:var(--w2);font-weight:700;">had been</span> in the water / I <span style="color:var(--w2);font-weight:700;">had only seen</span> / the train <span style="color:var(--w2);font-weight:700;">had left</span></td>
+          <td style="text-align:center; font-weight:700; color:var(--w2);">8/9</td>
+          <td>before/after/by the time 접속사와 결합. 일정표 보고 과거완료 쓰기(군산동원 26번) 유형도 출제</td>
+        </tr>
+        <tr>
+          <td>동사강조 do/does/did</td>
+          <td>spinach <span style="color:var(--w3);font-weight:700;">does</span> have nutrients / She <span style="color:var(--w3);font-weight:700;">does</span> want / He <span style="color:var(--w3);font-weight:700;">does</span> look nice</td>
+          <td style="text-align:center; font-weight:700; color:var(--w3);">8/9</td>
+          <td>강조 do와 조동사 do의 혼동. 영작형 문항("동사 강조하여 문장 쓰시오")으로도 출제</td>
+        </tr>
+        <tr>
+          <td>간접의문문 어순</td>
+          <td>I wonder <span style="color:var(--w4);font-weight:700;">where that music is coming from</span> / tell me <span style="color:var(--w4);font-weight:700;">what you're planning</span></td>
+          <td style="text-align:center; font-weight:700; color:var(--w4);">9/9</td>
+          <td>어순 도치 오류가 핵심 함정. "I wonder where <em>is</em> that music"이 대표적 오답</td>
+        </tr>
+        <tr>
+          <td>독해 — Zin Kim 해녀 지문</td>
+          <td>4과 인터뷰 전체: 해녀 특징 3가지·박람회 에피소드·농악 대화</td>
+          <td style="text-align:center; font-weight:700; color:var(--w5);">9/9</td>
+          <td>세부사항 일치·불일치, 빈칸 채우기, 내용 요약, 지칭 대상 파악 모두 출제</td>
+        </tr>
+        <tr>
+          <td>독해 — 시금치·당근·토마토</td>
+          <td>3과 "Hidden Stories about Plants" 전체 3개 지문</td>
+          <td style="text-align:center; font-weight:700; color:var(--w5);">9/9</td>
+          <td>문장 삽입 위치, 내용 불일치, 답할 수 없는 질문, 글의 제목 파악 유형</td>
+        </tr>
+        <tr>
+          <td>대화 — 조언·설명 요청</td>
+          <td>What do you think I should do? / Could you explain what that is? / Why don't you ~?</td>
+          <td style="text-align:center; font-weight:700;">9/9</td>
+          <td>들어갈 수 없는 표현, 내용 일치, 화자 의도 파악. 3점 문항 다수</td>
+        </tr>
+        <tr>
+          <td>수동태 심화</td>
+          <td>spinach <span style="color:var(--w1);font-weight:700;">is called</span> / Crystal City, which <span style="color:var(--w1);font-weight:700;">is called</span> / was deeply <span style="color:var(--w1);font-weight:700;">moved</span></td>
+          <td style="text-align:center; font-weight:700;">7/9</td>
+          <td>관계대명사+be 생략과 결합된 복합 수동 형태가 특히 어려움. -ed/-ing 감정형 혼동 함정</td>
+        </tr>
+        <tr>
+          <td>it의 용법 구분</td>
+          <td>가주어 it / 비인칭 it / 강조구문 It ~ that / 대명사 it (가람중 26~27번)</td>
+          <td style="text-align:center; font-weight:700;">4/9</td>
+          <td>상위권 변별 문항으로 가람중에서 심층 출제. that의 용법(관계대명사 vs 접속사 vs 강조)도 연계</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ═══ SECTION 3: 4대 문법 함정 분석 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Grammar Trap Analysis</div>
+    <h2 class="sec-title">4대 핵심 문법 — 학생들이 가장 많이 틀리는 함정 패턴</h2>
+
+    <div class="trap-grid">
+      <!-- 관계대명사+be -->
+      <div class="trap-card">
+        <div class="tc-head" style="background:var(--w1);">
+          <span class="tc-badge">Grammar 01</span>
+          <h4>관계대명사 + be동사 생략</h4>
+        </div>
+        <div class="tc-body">
+          <div class="tc-eg">
+            <div class="label">▼ 함정 패턴</div>
+            <div class="wrong">✗ a man naming Robert Johnson</div>
+            <div class="wrong">✗ the letter writing in English</div>
+            <div class="wrong">✗ the girl walked her dog (동사 중복)</div>
+            <br>
+            <div class="label">▼ 올바른 형태</div>
+            <div class="right">○ a man named Robert Johnson</div>
+            <div class="right">○ the letter written in English</div>
+            <div class="right">○ the girl walking her dog</div>
+          </div>
+          <div class="tc-point">
+            <strong>핵심 규칙:</strong> 명사가 동작을 하면 ~ing (능동), 동작을 받으면 p.p. (수동). "관계대명사+be를 지우면 뭐가 남는가?"로 판단하면 쉽습니다. <strong>관계절 내 주어 중복 오류</strong>("the girl who she is kind")도 함께 정리.
+          </div>
+        </div>
+      </div>
+
+      <!-- 과거완료 -->
+      <div class="trap-card">
+        <div class="tc-head" style="background:var(--w2);">
+          <span class="tc-badge">Grammar 02</span>
+          <h4>과거완료 (had + p.p.)</h4>
+        </div>
+        <div class="tc-body">
+          <div class="tc-eg">
+            <div class="label">▼ 함정 패턴</div>
+            <div class="wrong">✗ She was crying with happy (→ happiness)</div>
+            <div class="wrong">✗ the train already left (→ had left)</div>
+            <div class="wrong">✗ He had arrived after the party had begun (→ began)</div>
+            <br>
+            <div class="label">▼ 올바른 형태</div>
+            <div class="right">○ She had been in the water for 5 hours</div>
+            <div class="right">○ By the time I got there, the train had left</div>
+            <div class="right">○ He arrived after the party had begun</div>
+          </div>
+          <div class="tc-point">
+            <strong>핵심 규칙:</strong> 먼저 일어난 사건 = had p.p. 나중 = 과거 단순. <strong>before 앞</strong>이 더 나중이고, <strong>after 뒤</strong>가 더 나중임을 혼동하지 말 것. (군산동원 6번, 옥천여 23번 반드시 확인)
+          </div>
+        </div>
+      </div>
+
+      <!-- 동사강조 do -->
+      <div class="trap-card">
+        <div class="tc-head" style="background:var(--w3);">
+          <span class="tc-badge">Grammar 03</span>
+          <h4>동사강조 do / does / did</h4>
+        </div>
+        <div class="tc-body">
+          <div class="tc-eg">
+            <div class="label">▼ 함정 패턴</div>
+            <div class="wrong">✗ She do want to go (→ does)</div>
+            <div class="wrong">✗ He did looked nice (→ look, 원형)</div>
+            <div class="wrong">✗ You do did your best (이중 오류)</div>
+            <br>
+            <div class="label">▼ 올바른 형태</div>
+            <div class="right">○ Carrots do keep our eyes healthy</div>
+            <div class="right">○ She does want to travel abroad</div>
+            <div class="right">○ I did send you an e-mail this morning</div>
+          </div>
+          <div class="tc-point">
+            <strong>핵심 규칙:</strong> do/does/did 뒤에는 반드시 <strong>동사원형</strong>. 주어 수와 시제는 do 자체에 담김. 영작형("동사 강조하여 다시 쓰시오")은 군산동원 24번 풀어보기.
+          </div>
+        </div>
+      </div>
+
+      <!-- 간접의문문 -->
+      <div class="trap-card">
+        <div class="tc-head" style="background:var(--w4);">
+          <span class="tc-badge">Grammar 04</span>
+          <h4>간접의문문 어순</h4>
+        </div>
+        <div class="tc-body">
+          <div class="tc-eg">
+            <div class="label">▼ 함정 패턴</div>
+            <div class="wrong">✗ I wonder where is that music coming from</div>
+            <div class="wrong">✗ Can you tell me what did you do?</div>
+            <div class="wrong">✗ Do you know where does she live?</div>
+            <br>
+            <div class="label">▼ 올바른 형태</div>
+            <div class="right">○ I wonder where that music is coming from</div>
+            <div class="right">○ Can you tell me what you did?</div>
+            <div class="right">○ Do you know where she lives?</div>
+          </div>
+          <div class="tc-point">
+            <strong>핵심 규칙:</strong> 간접의문문 = <strong>의문사 + 주어 + 동사</strong> (도치 불가). 의문사가 주어인 경우(who, what)는 그대로 유지. 수곡 24번, 동패 8번, 월촌 30번 집중 학습.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 추가 함정: -ed/-ing 감정형 -->
+    <div class="callout red">
+      <div class="callout-label" style="color:var(--w1);">⚠ 추가 함정 — -ed / -ing 감정 형용사 (전 학교 출제)</div>
+      <strong>9개교 모두</strong>에서 출제된 함정입니다. "Everyone was deeply <strong>moved</strong>(○) / moving(×)" — 사람이 감정을 느끼면 <strong>-ed형</strong>, 사물·상황이 감정을 유발하면 <strong>-ing형</strong>입니다. surprised/surprising, tired/tiring, moved/moving, bored/boring, excited/exciting 세트를 반드시 정리하세요.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 4: 독해·대화 핵심 패턴 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Reading & Dialogue Patterns</div>
+    <h2 class="sec-title">독해 지문 · 대화문 — 9개교 공통 출제 유형 완전 정리</h2>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:24px;">
+      <div>
+        <div style="font-size:10px; font-family:'Oswald',sans-serif; letter-spacing:0.2em; text-transform:uppercase; color:var(--w5); margin-bottom:10px;">3과 지문 — 시금치·당근·토마토</div>
+        <div class="pattern-list">
+          <div class="pl-item">
+            <div class="pl-icon" style="background:var(--w3)l; border-right:1px solid var(--border);">🥬</div>
+            <div class="pl-body">
+              <h5>시금치(Spinach) 지문 핵심</h5>
+              <p>Popeye → 1930년대 미국 → Crystal City → 폭탄 감지. <strong>"which is called"</strong>가 핵심 어법. "spinach does have"(동사강조)·"bombs hidden"(과거분사) 집중 출제.</p>
+            </div>
+          </div>
+          <div class="pl-item">
+            <div class="pl-icon" style="background:var(--w4)l; border-right:1px solid var(--border);">🥕</div>
+            <div class="pl-body">
+              <h5>당근(Carrots) 지문 핵심</h5>
+              <p>2차세계대전 → 레이더 비밀 → 당근 거짓 기사 → 비타민A. "which does keep our eyes healthy"(강조+관계대명사). 문장 삽입 위치가 자주 출제됨.</p>
+            </div>
+          </div>
+          <div class="pl-item">
+            <div class="pl-icon" style="border-right:1px solid var(--border);">🍅</div>
+            <div class="pl-body">
+              <h5>토마토(Tomatoes) 지문 핵심</h5>
+              <p>Robert Johnson 1820년 → 미국인들이 먹기 시작 → 곤충 퇴치. "a man named Robert"(분사), "Americans have enjoyed"(현재완료). 내용 불일치 문항 단골.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size:10px; font-family:'Oswald',sans-serif; letter-spacing:0.2em; text-transform:uppercase; color:var(--w5); margin-bottom:10px;">4과 지문 — Zin Kim 해녀 인터뷰</div>
+        <div class="pattern-list">
+          <div class="pl-item">
+            <div class="pl-icon" style="border-right:1px solid var(--border);">🤿</div>
+            <div class="pl-body">
+              <h5>해녀 소개 + 관심 계기</h5>
+              <p>"I happened to take pictures" / "she kept laughing even after she <strong>had been</strong> in the water"(과거완료). 시간 순서 배열, 내용 일치, 지칭 대상 파악 문항으로 출제.</p>
+            </div>
+          </div>
+          <div class="pl-item">
+            <div class="pl-icon" style="border-right:1px solid var(--border);">🌊</div>
+            <div class="pl-body">
+              <h5>해녀의 특징 3가지</h5>
+              <p>① 강인한 여성 상징 ② 공동체(경험자→초보자 훈련) ③ 호흡장치 없이 → 적게 채취 → 해양환경 보호. "which is a volcanic island"(관계대명사). 내용 불일치 단골 출제.</p>
+            </div>
+          </div>
+          <div class="pl-item">
+            <div class="pl-icon" style="border-right:1px solid var(--border);">🎤</div>
+            <div class="pl-body">
+              <h5>박람회 에피소드 + 미래 계획</h5>
+              <p>"Everyone was deeply moved"(-ed형). "what you're planning to do"(간접의문문). 빈칸 채우기·요약문 완성·내용 일치 복합 출제. "I've never known"(현재완료 경험) 해석 주의.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout blue">
+      <div class="callout-label" style="color:var(--w2);">📖 독해 고득점 비결</div>
+      <strong>세부사항 문항에서 자주 나오는 함정:</strong> 지문에 있는 단어를 그대로 쓰되 주어·목적어를 바꾼 선택지, 또는 지문에 없는 정보를 있는 것처럼 가장한 선택지입니다. "Jejudo is <strong>not</strong> suitable for farming"처럼 부정어 하나로 뒤집는 패턴이 옥천여자중(18번), 동패중(22번)에서 확인됩니다. 읽을 때 부정어에 동그라미 치는 습관을 만드세요.
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 5: 6주 로드맵 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">6-Week Study Roadmap</div>
+    <h2 class="sec-title">기말고사까지 6주 — 주차별 집중 학습 로드맵</h2>
+
+    <div class="callout green" style="margin-bottom:28px;">
+      <div class="callout-label" style="color:var(--w3);">📅 로드맵 활용법</div>
+      이 로드맵은 <strong>시험 6주 전</strong>을 기준으로 설계되었습니다. 남은 기간에 따라 1~2주씩 압축 가능합니다. 각 주차의 "집중 포인트"는 9개교 기출에서 출제 빈도가 가장 높은 순서로 배치했습니다.
+    </div>
+
+    <div class="weeks" style="border:1px solid var(--border); overflow:hidden;">
+
+      <!-- Week 1 -->
+      <div class="week-item">
+        <div class="week-left" style="background:var(--w1);">
+          <span class="week-num">Week</span>
+          <span class="week-label">01</span>
+          <span class="week-tag">관계대명사+be</span>
+        </div>
+        <div class="week-right">
+          <h4>관계대명사+be동사 생략 — 분사 수식 완전 정복</h4>
+          <p class="wdesc">9개교 전원 출제. 기말의 가장 기본적이면서 함정이 많은 단원입니다. 능동(-ing)과 수동(p.p.)의 구분을 자동화하는 것이 이 주의 목표입니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화:</strong> 관계대명사+be 생략 원리 이해 → "the girl who is dancing" = "the girl dancing" 변환 10쌍 연습</li>
+            <li><strong>수·목:</strong> 능동(~ing) vs 수동(p.p.) 판별 훈련 — "a man naming(×)/named(○) Robert", "letters written(○)/writing(×) in English" 20문장</li>
+            <li><strong>금:</strong> 9개교 기출 중 관계대명사+be 관련 문항 전부 풀기 (수곡 13·14번, 월촌 11번, 가경 9·15번)</li>
+            <li><strong>주말:</strong> 오답 원인 분석 — "왜 틀렸는가"를 한 문장으로 설명할 수 있을 때까지 반복</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:var(--w1);color:var(--w1);">능동 ~ing</span>
+            <span class="wf-tag" style="border-color:var(--w1);color:var(--w1);">수동 p.p.</span>
+            <span class="wf-tag" style="border-color:var(--w1);color:var(--w1);">-ed/-ing 감정형용사</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 2 -->
+      <div class="week-item">
+        <div class="week-left" style="background:var(--w2);">
+          <span class="week-num">Week</span>
+          <span class="week-label">02</span>
+          <span class="week-tag">과거완료</span>
+        </div>
+        <div class="week-right">
+          <h4>과거완료 (had p.p.) — 시간 순서 감각 훈련</h4>
+          <p class="wdesc">8개교 출제. 특히 군산동원(26번 일정표 영작), 옥천여자중(23번 기차역 스토리), 월촌(32번 Patrick 이야기), 해마루(15번)의 과거완료 문항은 반드시 풀어봐야 합니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화:</strong> 과거완료 공식 완성 — "더 먼저 일어난 사건 = had p.p." 시각화 도표 그리기. before/after/by the time/when 접속사별 시제 정리</li>
+            <li><strong>수·목:</strong> 헷갈리는 패턴 집중 — "He arrived after the party had begun(○)" vs "He had arrived after the party had begun(×)" 구분 20문장</li>
+            <li><strong>금:</strong> 군산동원 26번 일정표 영작 풀기 + 옥천여 23번 "Jennie's Seoul trip" 유형 직접 써보기</li>
+            <li><strong>주말:</strong> 4과 해녀 지문 "she had been in the water for over five hours" 포함 문장 5개를 시제 바꿔 재작성 연습</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:var(--w2);color:var(--w2);">had p.p.</span>
+            <span class="wf-tag" style="border-color:var(--w2);color:var(--w2);">before/after 구분</span>
+            <span class="wf-tag" style="border-color:var(--w2);color:var(--w2);">by the time</span>
+            <span class="wf-tag" style="border-color:var(--w2);color:var(--w2);">일정표 영작</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 3 -->
+      <div class="week-item">
+        <div class="week-left" style="background:var(--w3);">
+          <span class="week-num">Week</span>
+          <span class="week-label">03</span>
+          <span class="week-tag">동사강조 do</span>
+        </div>
+        <div class="week-right">
+          <h4>동사강조 do/does/did + 간접의문문 어순</h4>
+          <p class="wdesc">이 두 문법은 한 주에 함께 정리하면 효율적입니다. 동사강조 do는 영작형으로, 간접의문문은 어순 판별형으로 주로 출제됩니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화 (동사강조):</strong> do/does/did + 동사원형 규칙 암기. 교과서 3과 문장 중 "spinach does have", "carrots do keep"을 찾아 밑줄 → 영작 연습. 군산동원 24번 유형 직접 써보기</li>
+            <li><strong>수·목 (간접의문문):</strong> "의문사+주어+동사" 어순 굳히기. "I wonder where that music is coming from" 한 문장을 10번 손으로 써보기. 도치 형태("where is coming")와 비교</li>
+            <li><strong>금:</strong> 수곡 3번(what/why 구분), 동패 8번(어법상 옳은 것), 월촌 5번(빈칸) 풀기</li>
+            <li><strong>주말:</strong> 간접의문문 영작 5문장 — 일상 대화로 만들어 직접 써보기</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:var(--w3);color:var(--w3);">do/does/did+원형</span>
+            <span class="wf-tag" style="border-color:var(--w4);color:var(--w4);">의문사+주어+동사</span>
+            <span class="wf-tag" style="border-color:var(--w4);color:var(--w4);">도치 금지</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 4 -->
+      <div class="week-item">
+        <div class="week-left" style="background:#4a4a4a;">
+          <span class="week-num">Week</span>
+          <span class="week-label">04</span>
+          <span class="week-tag">독해 지문</span>
+        </div>
+        <div class="week-right">
+          <h4>교과서 3과·4과 지문 완전 숙지 — 내용 + 어법 동시 정복</h4>
+          <p class="wdesc">독해는 지문 내용을 알면 세부사항 문항이 쉬워집니다. 이 주는 3과(시금치·당근·토마토)와 4과(해녀 인터뷰 전체)를 "내용 + 어법"을 동시에 보면서 정리합니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화 (3과):</strong> 시금치·당근·토마토 지문을 각 단락별로 한 문장 요약 써보기. 밑줄 친 어법 오류(which called→is called, has→have 등) 직접 고쳐보기</li>
+            <li><strong>수·목 (4과):</strong> Zin Kim 인터뷰 전체 단락 순서 암기 — 계기→특징3가지→박람회→미래계획. 각 단락에서 관계대명사·과거완료·간접의문문 문장 찾아 표시</li>
+            <li><strong>금:</strong> 9개교 기출 중 "내용 일치·불일치" 문항(가람 6번, 동패 9번, 수곡 19번 등) 15문항 집중 풀기</li>
+            <li><strong>주말:</strong> "답할 수 없는 질문 고르기" 유형 집중 (군산동원 15번, 옥천여 14번, 수곡 6번) — 지문에 없는 정보 찾기 훈련</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:#4a4a4a;color:#4a4a4a;">지문 내용 암기</span>
+            <span class="wf-tag" style="border-color:#4a4a4a;color:#4a4a4a;">부정어 체크</span>
+            <span class="wf-tag" style="border-color:#4a4a4a;color:#4a4a4a;">단락 요약</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 5 -->
+      <div class="week-item">
+        <div class="week-left" style="background:var(--w5);">
+          <span class="week-num">Week</span>
+          <span class="week-label">05</span>
+          <span class="week-tag">실전 통합</span>
+        </div>
+        <div class="week-right">
+          <h4>실전 기출 풀기 + 복합 어법 통합 훈련</h4>
+          <p class="wdesc">1~4주에 배운 것을 실제 기출 문항으로 통합 적용하는 주입니다. 어법 개수 세기 유형(가경 7번, 동패 10번)은 1~4주 문법을 동시에 적용해야 하는 최고난도 문항입니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화:</strong> 9개교 기출 중 "어법상 어색한 것 / 옳은 것 개수 세기" 문항 전부 풀기 (가경 7번, 가람 7·12번, 수곡 12번, 월촌 11·13번, 동패 10번)</li>
+            <li><strong>수·목:</strong> 대화문 특화 훈련 — "들어갈 수 없는 표현", "어색한 대화", "빈칸 채우기" 유형 20문항. 화자의 의도 파악에 집중</li>
+            <li><strong>금:</strong> 미니 모의고사 — 기출 1개교분(25문항) 45분 안에 완주. 시간 배분 전략 체감</li>
+            <li><strong>주말:</strong> 오답 분류 — ①어법 실수 ②내용 오해 ③시간 부족 중 원인 파악 후 각각 대책 세우기</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:var(--w5);color:var(--w5);">개수 세기 문항</span>
+            <span class="wf-tag" style="border-color:var(--w5);color:var(--w5);">복합 어법 판별</span>
+            <span class="wf-tag" style="border-color:var(--w5);color:var(--w5);">타임 시뮬레이션</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 6 -->
+      <div class="week-item">
+        <div class="week-left" style="background:#8b1a1a;">
+          <span class="week-num">Week</span>
+          <span class="week-label">06</span>
+          <span class="week-tag">최종 마무리</span>
+        </div>
+        <div class="week-right">
+          <h4>오답 노트 점검 + 배점 전략 + 시험 전날 루틴</h4>
+          <p class="wdesc">마지막 주는 새로운 것을 배우지 않습니다. 지금까지 틀린 문항들을 반복 확인하고, 시험 당일 배점 순서 전략을 몸에 익힙니다.</p>
+          <ul class="week-tasks">
+            <li><strong>월·화:</strong> 오답 노트 최종 점검 — 1~5주에 틀린 문항 중 2회 이상 틀린 것만 모아 한 페이지 오답 정리지 작성</li>
+            <li><strong>수·목:</strong> 배점 순서 전략 훈련 — 대화문(3점) → 독해 세부사항(3~4점) → 어법 판별(4점) → 간접의문문/과거완료(4점) → 개수 세기(고난도) 순서로 풀기 연습</li>
+            <li><strong>금(시험 전날):</strong> 4과 지문 전체 소리 내어 읽기(15분) + 함정 패턴 4가지 확인표 보기(10분) + 오답 정리지 보기(10분). 새 문제는 풀지 말 것</li>
+            <li><strong>시험 당일:</strong> 선택지에서 부정어(not, no, never) 먼저 체크 → 지문의 근거 문장 직접 확인 후 정답 선택</li>
+          </ul>
+          <div class="week-focus">
+            <span class="wf-tag" style="border-color:#8b1a1a;color:#8b1a1a;">오답 노트</span>
+            <span class="wf-tag" style="border-color:#8b1a1a;color:#8b1a1a;">배점 순서</span>
+            <span class="wf-tag" style="border-color:#8b1a1a;color:#8b1a1a;">시험 당일 루틴</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 6: 점수대별 전략 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Score Strategy</div>
+    <h2 class="sec-title">현재 점수대별 — 기말고사 목표 점수 달성 전략</h2>
+
+    <div class="score-row" style="border:1px solid var(--border); overflow:hidden; margin-bottom:24px;">
+      <div class="sr sr1">
+        <div class="sr-band">90+점</div>
+        <div class="sr-title">최상위권 목표: 95점 이상</div>
+        <div class="sr-desc">개수 세기 문항(가람 7번, 동패 10번 유형)에서 단 한 개도 틀리지 않는 것이 핵심입니다. 관계대명사+be 생략의 미묘한 오류(주어 중복, 능동/수동 혼동)와 과거완료 시제의 복잡한 before/after 구분을 완벽히 처리해야 합니다. 영작형 문항에서 do 강조 + 원형 조합 오류 없이 쓸 수 있어야 합니다.</div>
+      </div>
+      <div class="sr sr2">
+        <div class="sr-band">80~89</div>
+        <div class="sr-title">상위권 목표: 90점 진입</div>
+        <div class="sr-desc">과거완료와 간접의문문 어법 문항에서 실수를 줄이는 것이 관건입니다. 독해 세부사항 문항에서 지문을 끝까지 읽지 않고 부분 판단하는 습관을 반드시 고쳐야 합니다. 대화문 화자 의도 파악에서 표면 행동이 아닌 목적을 읽는 훈련이 필요합니다.</div>
+      </div>
+      <div class="sr sr3">
+        <div class="sr-band">70~79</div>
+        <div class="sr-title">중위권 목표: 80점 진입</div>
+        <div class="sr-desc">분사 수식(named/named 구분)과 간접의문문 기본 어순을 완벽히 암기하는 것이 최우선입니다. 3과·4과 교과서 지문 내용을 먼저 완전히 이해하면 세부사항 3~4점 문항들을 확보할 수 있습니다. 함정형보다 기본형 문항부터 잡는 전략이 현실적입니다.</div>
+      </div>
+      <div class="sr sr4">
+        <div class="sr-band">~69점</div>
+        <div class="sr-title">기초 강화: 70점 이상 확보</div>
+        <div class="sr-desc">교과서 지문 내용 암기가 최우선입니다. 해녀 특징 3가지, 시금치·당근·토마토 각각의 핵심 사실을 한국어로 정확히 말할 수 있어야 내용 일치 문항을 맞힐 수 있습니다. 대화문 3점 문항을 먼저 모두 확보하는 전략이 효율적입니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 7: 학부모 체크리스트 ═══ -->
+<section>
+  <div class="wrap">
+    <div class="sec-eye">Parent Checklist</div>
+    <h2 class="sec-title">집에서 확인할 수 있는 — 12가지 준비 체크리스트</h2>
+
+    <div class="callout green" style="margin-bottom:24px;">
+      <div class="callout-label" style="color:var(--w3);">✓ 사용 방법</div>
+      항목을 클릭하면 체크됩니다. <strong>9개 이상 체크</strong>되면 기말 준비가 충실한 상태입니다. 체크 안 된 항목이 남은 6주의 학습 우선순위입니다.
+    </div>
+
+    <div class="checklist-3col">
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>분사 수식 능동/수동 즉시 구분</strong>"a man ___ Robert Johnson" 빈칸에 named/naming 중 어느 것인지 0.5초 안에 답할 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>-ed/-ing 감정 형용사 10개 암기</strong>surprised/surprising, moved/moving, bored/boring, excited/exciting, tired/tiring 세트를 문장과 함께 말할 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>과거완료 공식 설명 가능</strong>"by the time I got there, the train ___ already ___"에서 had left를 즉시 쓸 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>before/after + 과거완료 구분</strong>"He arrived after the party had begun(○)" vs "He had arrived after... had begun(×)" 차이를 설명할 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>동사강조 영작 완성</strong>"그녀는 정말로 여행을 원한다"를 "She does want to travel"로 즉시 영작할 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>간접의문문 어순 완벽 적용</strong>"I wonder where that music is coming from"을 도치 없이 쓸 수 있고, "where is coming(×)" 오류를 즉시 잡아낼 수 있다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>해녀 특징 3가지 한국어로 말하기</strong>① 강인한 여성 상징 ② 공동체 형성·상호 훈련 ③ 호흡장치 없이→적게 채취→해양환경 보호</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>3과 지문 핵심 사실 3개 말하기</strong>시금치(Popeye·Crystal City·폭탄 감지), 당근(레이더 비밀·비타민A), 토마토(Robert Johnson 1820·곤충 퇴치)</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>내용 불일치 문항 접근법 습관화</strong>선택지의 부정어(not/no/never)에 먼저 동그라미 → 지문의 해당 문장 직접 찾아 대조 → 그 다음 정답 선택</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>오답 원인 유형 분류 완료</strong>지금까지 틀린 문항을 ①어법 실수 ②내용 오해 ③시간 부족으로 분류하고 각각 대책을 세웠다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>45분 타임 시뮬레이션 1회 완료</strong>실제 기출 한 세트를 45분 안에 완주해보고 시간 배분 전략을 몸으로 익혔다</div>
+      </div>
+      <div class="cl-item">
+        <div class="cl-box" onclick="this.classList.toggle('checked')"></div>
+        <div><strong>배점 순서 전략 연습</strong>대화문(3점)→세부사항(3~4점)→어법(4점)→복합 고난도 순으로 푸는 전략을 실제 풀이에 적용해봤다</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>불로중학교 3학년 영어 기말고사 고득점 6주 전략</strong><br>
+  전국 9개교(가람·군산동원·가경·옥천여중·수곡·월암·월촌·해마루·동패) 기출 완전 분석 기반<br>
+  핵심 문법: 관계대명사+be생략 · 과거완료 · 동사강조 do · 간접의문문 · 교과서 3과·4과 지문
+</footer>
+
+</body>
+</html>
